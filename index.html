@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NORCET Saathi – MCQ Practice</title>
+<meta name="claude:search" content="NORCET Saathi: timed MCQ practice test for the NORCET nursing officer exam. Pick a set such as colostomy care or a mixed mock, answer with a question palette, mark for review, and get a score with negative marking and explanations. Resembles an online exam portal.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f4f9f8;--card:#fff;--ink:#14262b;--mute:#5a6e73;--line:#d3e1e0;--brand:#0f5c63;--on:#fff;--ok:#1b7a49;--bad:#c23b32;--mark:#b4730f;--sel:#dff0ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1819;--card:#16262a;--ink:#e6f1f0;--mute:#93a9ac;--line:#2a3f43;--brand:#5fc2c9;--on:#06282b;--ok:#4cc58a;--bad:#ef7b72;--mark:#e5a64b;--sel:#1d3a3e}}
+:root[data-theme="dark"]{--bg:#0e1819;--card:#16262a;--ink:#e6f1f0;--mute:#93a9ac;--line:#2a3f43;--brand:#5fc2c9;--on:#06282b;--ok:#4cc58a;--bad:#ef7b72;--mark:#e5a64b;--sel:#1d3a3e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:1.9rem;line-height:1.15;margin:8px 0 6px;font-weight:800}
+h2{font-size:1.1rem;margin:0 0 10px}
+p{margin:0 0 12px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.set{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px}
+.set b{display:block}.set span{color:var(--mute);font-size:.9rem}
+.btn{background:var(--brand);color:var(--on);border:0;border-radius:8px;padding:10px 16px;font-weight:600}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font-weight:600}
+.time{background:var(--ink);color:var(--bg);border-radius:8px;padding:4px 10px;font-variant-numeric:tabular-nums}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:8px}
+.opt.sel{background:var(--sel);border-color:var(--brand);box-shadow:inset 4px 0 0 var(--brand)}
+.opt.right{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.opt.wrong{border-color:var(--bad);box-shadow:inset 4px 0 0 var(--bad)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.pal button{height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.pal .a{background:var(--ok);color:#fff;border-color:var(--ok)}
+.pal .m{background:var(--mark);color:#fff;border-color:var(--mark)}
+.pal .c{outline:3px solid var(--brand)}
+.score{font-size:3rem;font-weight:800;line-height:1}
+.stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}
+.stats div{min-width:80px}.stats b{display:block;font-size:1.3rem}
+.ex{background:var(--sel);border-radius:8px;padding:10px;margin-top:8px;font-size:.95rem}
+.tag{font-size:.8rem;color:var(--mute)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const Q=[
+["Colostomy","Which type of colostomy produces the most formed stool?",["Ascending colostomy","Transverse colostomy","Sigmoid colostomy","Ileostomy"],2,"More colon remains before the stoma, so more water is absorbed. Sigmoid output is formed."],
+["Colostomy","Six hours after surgery the stoma looks dark purple-black. Priority action?",["Warm compress and reassess in 4 hours","Document and reassess next shift","Notify the surgeon immediately","Change the pouch and apply barrier cream"],2,"A dusky or black stoma means ischemia. It is a surgical emergency."],
+["Colostomy","The skin barrier opening should be cut how much larger than the stoma?",["Same size","1/8 inch (about 3 mm)","1 inch","2 inches"],1,"A small margin protects skin without squeezing the stoma."],
+["Colostomy","During irrigation the patient has abdominal cramping. The nurse should:",["Raise the container to finish faster","Give a laxative","Remove the cone and abandon the procedure","Stop or clamp the flow until cramping subsides"],3,"Cramping means flow is too fast or too much. Stop, wait, then resume slowly."],
+["Colostomy","Best candidate for colostomy irrigation?",["Ileostomy","Ascending colostomy with liquid stool","Loop transverse colostomy","Permanent sigmoid colostomy with formed stool"],3,"Irrigation needs formed, predictable stool."],
+["Colostomy","Ribbon-like stool and difficulty passing stool through a colostomy suggest:",["Prolapse","Retraction","Stenosis","Parastomal hernia"],2,"Stenosis is narrowing of the stoma opening."],
+["Colostomy","After abdominoperineal resection for low rectal cancer, the stoma is:",["Temporary loop colostomy","Permanent end sigmoid colostomy","Ileostomy with reservoir","Cecostomy"],1,"The rectum and anus are removed, so the colostomy is permanent."],
+["Colostomy","When should stoma size be re-measured for a permanent wafer?",["Every 24 hours","Never","After 6 months","After about 6–8 weeks"],3,"Swelling subsides and the stoma shrinks over 6–8 weeks."],
+["Mixed","Normal serum potassium in adults:",["2.5–3.0 mEq/L","3.5–5.0 mEq/L","5.5–6.5 mEq/L","135–145 mEq/L"],1,"135–145 is sodium, not potassium."],
+["Mixed","Antidote for heparin overdose:",["Vitamin K","Naloxone","Protamine sulfate","Flumazenil"],2,"Vitamin K is for warfarin."],
+["Mixed","Antidote for paracetamol poisoning:",["Atropine","N-acetylcysteine","Pralidoxime","Dimercaprol"],1,"It replenishes glutathione and protects the liver."],
+["Mixed","Normal fetal heart rate:",["80–100 bpm","100–120 bpm","110–160 bpm","160–180 bpm"],2,"Below 110 is bradycardia, above 160 is tachycardia."],
+["Mixed","Cullen’s sign is associated with:",["Appendicitis","Cholecystitis","Intestinal obstruction","Acute hemorrhagic pancreatitis"],3,"Periumbilical bruising from retroperitoneal bleeding."],
+["Mixed","Minimum possible Glasgow Coma Scale score:",["0","1","3","5"],2,"Eye 1 + Verbal 1 + Motor 1 = 3."],
+["Mixed","Chvostek’s and Trousseau’s signs indicate:",["Hypercalcemia","Hypocalcemia","Hyperkalemia","Hyponatremia"],1,"Low calcium causes neuromuscular irritability and tetany."],
+["Mixed","Parkland formula fluid schedule in the first 24 hours:",["All in first 8 hours","Equal every 6 hours","Half in first 8 hours, half over next 16","One-third in first 8 hours"],2,"4 mL × kg × %TBSA of Ringer’s lactate, half in the first 8 hours."],
+["Mixed","First-line drug in anaphylaxis:",["IV hydrocortisone","Oral antihistamine","Salbutamol nebulisation","IM epinephrine"],3,"Give IM into the mid-outer thigh immediately."],
+["Mixed","Therapeutic serum lithium level:",["0.1–0.3 mEq/L","0.6–1.2 mEq/L","1.5–2.5 mEq/L","2.0–3.0 mEq/L"],1,"Above 1.5 mEq/L suggests toxicity."]
+];
+const SETS={col:{n:"Colostomy care",d:"8 questions, hard level",f:q=>q[0]==="Colostomy"},mix:{n:"Mixed mock",d:"10 questions across subjects",f:q=>q[0]==="Mixed"},all:{n:"Full test",d:"All 18 questions",f:()=>true}};
+let S,T;const app=document.getElementById("app");
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+function home(){clearInterval(T);app.innerHTML=`<h1>NORCET Saathi</h1><p>Free MCQ practice for nursing officers. Exam style: 1 minute per question, +1 for correct, −⅓ for wrong, no mark for skipped.</p>`+Object.keys(SETS).map(k=>`<button class="set" data-k="${k}"><b>${SETS[k].n}</b><span>${SETS[k].d}</span></button>`).join("");
+app.querySelectorAll(".set").forEach(b=>b.onclick=()=>start(b.dataset.k));}
+function start(k){const qs=Q.filter(SETS[k].f);S={k,qs,ans:qs.map(()=>-1),mark:qs.map(()=>false),i:0,left:qs.length*60,arm:false};clearInterval(T);T=setInterval(()=>{S.left--;const t=document.getElementById("t");if(t)t.textContent=fmt(S.left);if(S.left<=0)finish()},1000);test();}
+function test(){const {qs,ans,mark,i}=S,q=qs[i];
+app.innerHTML=`<div class="bar"><span>${SETS[S.k].n}</span><span class="time" id="t">${fmt(S.left)}</span></div>
+<div class="card"><div class="tag">Question ${i+1} of ${qs.length}</div><h2>${q[1]}</h2>${q[2].map((o,j)=>`<button class="opt ${ans[i]===j?"sel":""}" data-j="${j}">${"ABCD"[j]}. ${o}</button>`).join("")}
+<div class="row"><button class="btn alt" id="pv">Previous</button><button class="btn alt" id="mk">${mark[i]?"Unmark review":"Mark for review"}</button><button class="btn alt" id="cl">Clear answer</button><button class="btn" id="nx">Save and next</button></div></div>
+<div class="card"><div class="pal">${qs.map((_,n)=>`<button data-n="${n}" class="${ans[n]>=0?"a":""} ${mark[n]?"m":""} ${n===i?"c":""}">${n+1}</button>`).join("")}</div>
+<p class="tag" style="margin-top:8px">Green = answered, amber = marked for review.</p>
+<div class="row"><button class="btn" id="sb">${S.arm?"Tap again to submit":"Submit test"}</button></div></div>`;
+app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ans[i]=+b.dataset.j;S.arm=false;test()});
+app.querySelectorAll(".pal button").forEach(b=>b.onclick=()=>{S.i=+b.dataset.n;S.arm=false;test()});
+document.getElementById("pv").onclick=()=>{S.i=Math.max(0,i-1);test()};
+document.getElementById("nx").onclick=()=>{S.i=Math.min(qs.length-1,i+1);test()};
+document.getElementById("mk").onclick=()=>{mark[i]=!mark[i];test()};
+document.getElementById("cl").onclick=()=>{ans[i]=-1;test()};
+document.getElementById("sb").onclick=()=>{if(S.arm)finish();else{S.arm=true;test()}};}
+function finish(){clearInterval(T);const {qs,ans}=S;let c=0,w=0;ans.forEach((a,n)=>{if(a>=0){a===qs[n][3]?c++:w++}});
+const sc=(c-w/3).toFixed(2),sk=qs.length-c-w,pct=Math.max(0,Math.round(sc/qs.length*100));
+app.innerHTML=`<h1>Your result</h1><div class="card"><div class="score">${sc} <span style="font-size:1.1rem;color:var(--mute)">/ ${qs.length}</span></div>
+<div class="stats"><div><b>${c}</b>Correct</div><div><b>${w}</b>Wrong</div><div><b>${sk}</b>Skipped</div><div><b>${pct}%</b>Score</div></div>
+<div class="row"><button class="btn" id="rt">Retry this set</button><button class="btn alt" id="hm">All sets</button></div></div><h2>Review</h2>`+
+qs.map((q,n)=>`<div class="card"><div class="tag">Question ${n+1}${ans[n]<0?" · skipped":""}</div><h2>${q[1]}</h2>${q[2].map((o,j)=>`<div class="opt ${j===q[3]?"right":ans[n]===j?"wrong":""}">${"ABCD"[j]}. ${o}</div>`).join("")}<div class="ex">${q[4]}</div></div>`).join("");
+document.getElementById("rt").onclick=()=>start(S.k);document.getElementById("hm").onclick=home;window.scrollTo(0,0);}
+home();
+</script>
+</body>
+</html>
